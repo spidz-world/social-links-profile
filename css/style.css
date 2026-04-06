@@ -1,0 +1,151 @@
+:root
+{
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+
+    /* --space-1: 8px;
+    --space-2: 12px;
+    --space-3: 16px;
+    --space-4: 24px;
+    --space-5: 32px; */
+}
+
+body
+{
+    font-family: "Inter", sans-serif;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: var(--grey-900);
+
+    font-size: 0.875rem;
+}
+
+img
+{
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+}
+
+h1
+{
+    color: var(--white);
+    margin: 0;
+    /* font-size: 1.7rem; */
+    font-size: 1.55rem;
+}
+
+p
+{
+    margin: 0;
+}
+
+a 
+{
+    text-decoration: none;
+    color: var(--white);
+    background-color: var(--grey-700);
+    padding: 12px 24px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    border-radius: 8px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 2px;
+}
+
+a:hover
+{
+    background-color: var(--green);
+    color: var(--grey-900);
+}
+
+
+.inter-400
+{
+    font-weight: 400;
+}
+
+.inter-600
+{
+    font-weight: 600;
+}
+
+.inter-700
+{
+    font-weight: 700;
+}
+
+.container
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* gap: 1rem; */
+    justify-content: center;
+    background-color: var(--grey-800);
+    padding: 32px;
+    border-radius: 12px;
+    width: 100%;
+    width: 375px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.user-info
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 32px 0;
+}
+
+.user-info-place
+{
+    color: var(--green);
+}
+
+.content-bio
+{
+    color: var(--white);
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.content-links
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+}
+
+@media screen and (max-width: 28.125rem) {
+    .container
+    {
+        width: 100%;
+        padding: 24px;
+    }
+
+    .content-bio
+    {
+        font-size: clamp(0.75rem, 0.705rem + 0.23vw, 0.875rem);
+    }
+
+    a 
+    {
+        width: 15.625rem;
+    }
+    
+}
